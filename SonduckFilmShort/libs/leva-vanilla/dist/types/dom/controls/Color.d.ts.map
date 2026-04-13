@@ -1,0 +1,1 @@
+{"version":3,"file":"Color.d.ts","sourceRoot":"","sources":["../../../../src/dom/controls/Color.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,eAAe,MAAM,4BAA4B,CAAC;AAM9D,MAAM,CAAC,OAAO,OAAO,KAAK,CAAC,CAAC,SAAS,MAAM,EAAE,CAAC,SAAS,MAAM,CAAC;gBAChD,SAAS,EAAE,WAAW,EAAE,UAAU,EAAE,eAAe,CAAC,CAAC,EAAE,CAAC,CAAC;CA4EtE"}

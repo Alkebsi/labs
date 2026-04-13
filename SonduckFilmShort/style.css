@@ -1,0 +1,38 @@
+/* Generals */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  overflow: hidden;
+}
+
+.demo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  outline: none;
+}
+
+#demo-credit {
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  width: 95%;
+  padding: 10px;
+  z-index: 99;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    Helvetica, Arial, sans-serif;
+  font-size: 0.8em;
+}
+
+#logo-img {
+  position: fixed;
+  width: 120px;
+  padding: 10px 30px;
+  z-index: 99;
+}

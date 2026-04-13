@@ -1,0 +1,1 @@
+{"version":3,"file":"Slider.d.ts","sourceRoot":"","sources":["../../../../src/dom/controls/Slider.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,iBAAiB,MAAM,8BAA8B,CAAC;AAKlE,MAAM,CAAC,OAAO,OAAO,MAAM,CAAC,CAAC,SAAS,MAAM,EAAE,CAAC,SAAS,MAAM,CAAC;gBACjD,SAAS,EAAE,WAAW,EAAE,UAAU,EAAE,iBAAiB,CAAC,CAAC,EAAE,CAAC,CAAC;CA+MxE"}

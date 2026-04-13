@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sonduck Film #Shorts in WebGPU | MKebsi</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Essentials -->
+    <meta name="description" content="Re-creating one of SonduckFilm's YT Short videos in WebGPU" />
+    <meta name="author" content="Mohammed Alkebsi" />
+    <meta name="robots" content='index, follow' />
+    <link rel="canonical" href="http://alkebsi.github.io/labs/SonduckFilmShort/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#e6e6e6" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="http://alkebsi.github.io/labs/SonduckFilmShort/" />
+    <meta property="og:title" content="Sonduck Film #Shorts in WebGPU | MKebsi" />
+    <meta property="og:description" content="Re-creating one of SonduckFilm's YT Short videos in WebGPU" />
+    <meta property="og:image" content="http://alkebsi.github.io/labs/SonduckFilmShort/social/og-image.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sonduck Film #Shorts in WebGPU | MKebsi" />
+    <meta name="twitter:description" content="Re-creating one of SonduckFilm's YT Short videos in WebGPU" />
+    <meta name="twitter:image" content="http://alkebsi.github.io/labs/SonduckFilmShort/social/og-image.png" />
+
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": "Sonduck Film #Shorts in WebGPU",
+        "description": "A WebGPU lab experiment re-creating motion graphics inspired by SonduckFilm.",
+        "url": "http://alkebsi.github.io/labs/SonduckFilmShort/",
+        "codeRepository": "https://github.com/alkebsi",
+        "programmingLanguage": "JavaScript",
+        "runtimePlatform": "WebGPU",
+        "author": {
+          "@type": "Person",
+          "name": "Mohammed Alkebsi",
+          "url": "https://alkebsi.github.io/"
+        },
+        "license": "https://opensource.org/licenses/MIT",
+        "isBasedOn": "https://youtube.com/shorts/C8nPhdLPCMM?si=E55_eDIHBaEuhGOu"
+      }
+    </script>
+  </head>
+  <body>
+    <a href="https://alkebsi.github.io/" target="_blank">
+      <img src="./logo.svg" id="logo-img" alt="MKebsi logo" />
+    </a>
+    <canvas id="demo"></canvas>
+    <p id="demo-credit">
+      This was inspired from
+      <a
+        href="https://youtube.com/shorts/C8nPhdLPCMM?si=E55_eDIHBaEuhGOu"
+        target="_blank"
+        >SonduckFilm</a
+      >
+    </p>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://esm.sh/three@0.182.0",
+          "three/webgpu": "https://esm.sh/three@0.182.0/webgpu",
+          "three/tsl": "https://esm.sh/three@0.182.0/tsl",
+          "three/addons/": "https://esm.sh/three@0.182.0/examples/jsm/",
+          "stats-gl": "https://esm.sh/stats-gl",
+          "leva-vanilla": "./libs/leva-vanilla/dist/leva-vanilla.js"
+        }
+      }
+    </script>
+    <script type="module" src="./index.js"></script>
+  </body>
+</html>
